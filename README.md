@@ -17,14 +17,14 @@ using **Pandas**, **NumPy**, **Matplotlib**, **Seaborn**, and **Bokeh** (for int
 
 ---
 
-## ✨ What’s inside
+## What’s inside
 
 - `Report_comp_1800_001354599.pdf` — polished report with 8 visualisations and discussion.
 - `code_comp_1800_001354599.ipynb` — supporting notebook with additional exploration and interactive charts.
 - `LICENSE` — MIT; feel free to reference responsibly.
 - `.gitignore` — Python + Jupyter ignores.
 
-## 🧠 Key findings (at a glance)
+## Key findings (at a glance)
 
 - **Seasonality:** Customer visits trough in **February** and peak in **December**.  
 - **Correlations:** Strong positive links between **store size**, **staff count**, and **marketing spend**; weaker ties for overheads.  
@@ -34,12 +34,12 @@ using **Pandas**, **NumPy**, **Matplotlib**, **Seaborn**, and **Bokeh** (for int
 
 *(Full rationale and visuals are in the PDF and notebook.)*
 
-## 🛠️ Tech stack
+##  Tech stack
 
 - Python 3.x, Jupyter/Colab  
 - pandas, numpy, matplotlib, seaborn, bokeh
 
-## 🚀 Run locally
+## Run locally
 
 1. Clone the repo
    ```bash
@@ -59,7 +59,7 @@ using **Pandas**, **NumPy**, **Matplotlib**, **Seaborn**, and **Bokeh** (for int
 
 > **Note:** The original dataset paths are per‑student. Replace with your own or mock sample data if reproducing.
 
-## 🖼️ Visualisations (curated sample)
+## Visualisations (curated sample)
 
 - **Time series:** Daily customers with rolling average per store
 - **Correlation heatmap:** Store‑level features
@@ -70,7 +70,7 @@ using **Pandas**, **NumPy**, **Matplotlib**, **Seaborn**, and **Bokeh** (for int
 - **Interactive:** Store comparison (daily customers)
 - **Interactive:** Marketing vs Overheads (hover to inspect outliers)
 
-## 📣 Portfolio notes (for recruiters)
+## Portfolio notes (for recruiters)
 
 - Clear analytical framing → stakeholder‑friendly narrative
 - Reproducible notebook & clean visuals
@@ -81,8 +81,8 @@ If this resonates with your team’s work, I’m happy to discuss how I can brin
 
 ---
 
-### 📜 License
+###  License
 MIT — see `LICENSE`
 
-### 🙌 Acknowledgements
+###  Acknowledgements
 University coursework brief; visualisation libraries authors; teaching staff.
